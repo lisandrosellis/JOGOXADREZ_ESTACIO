@@ -1,16 +1,6 @@
 # jogo_de_xadrez
 Um jogo de xadrez escrito em C.
 
-Integrantes:
-- André Macedo Prado Valle             - 17/0005950
-- Danilo Inácio dos Santos Silva       - 17/0031861
-- Eduardo Lemos Rocha                  - 17/0009157
-- Felipe Lima Vaz                      - 17/0057852
-- João Paulo Marcondes D'Oliveira      - 17/0069923
-- Kálley Wilkerson Rodrigues Alexandre - 17/0038050
-
------------------------
-
 Instruções:
 
 Primeiramente, abre-se a pasta src, que está dentro do diretório jogo_de_xadrez, no terminal. Em seguida, compila-se o programa escrevendo make. Para iniciar a execução do programa, digita-se no terminal, dentro da pasta src, a seguinte instrução: ./main.
